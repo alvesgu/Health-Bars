@@ -98,7 +98,7 @@ The mod DLL and manifest are copied to `Stardew Valley/Mods/HealthBars/` automat
 - **[alvesgu](https://github.com/alvesgu)** — mod author
 - [SMAPI](https://smapi.io/) by Pathoschild
 - [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098) by spacechase0
-- Monster health bar concept inspired by [hp-bars](https://github.com/mk-gg/hp-bars) by mk-gg, [Enemy Health Bar](https://www.nexusmods.com/stardewvalley/mods/7889) by OrSpeeder, and [Mini Bars](https://www.nexusmods.com/stardewvalley/mods/5967) by Coldopa
+- Monster health bar concept inspired by [hp-bars](https://github.com/mk-gg/hp-bars) by mk-gg, [Enemy Health Bar](https://www.nexusmods.com/stardewvalley/mods/193) by OrSpeeder, and [Mini Bars](https://www.nexusmods.com/stardewvalley/mods/8329) by GukelZ
 
 ---
 
