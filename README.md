@@ -1,6 +1,6 @@
 # Health Bars
 
-A [Stardew Valley](https://www.stardewvalley.net/) mod that displays a health bar above your character while you play. Fully customizable through an in-game menu.
+A [Stardew Valley](https://www.stardewvalley.net/) mod that displays a health bar above your character while you play. Fully customizable through an in-game menu. Published *only* at https://www.nexusmods.com/stardewvalley/mods/48140
 
 ---
 
